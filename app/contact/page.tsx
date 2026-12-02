@@ -13,7 +13,7 @@ const socials = [
     },
     {
         icon: <Github size={20}/>,
-        href: "https://github.com/tw4",
+        href: "https://github.com/mert-turkoglu",
         label: "Github",
         handle: "TW4",
     },
